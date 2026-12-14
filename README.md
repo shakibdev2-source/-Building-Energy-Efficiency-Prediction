@@ -41,6 +41,7 @@
 ## Quick Start
 ```bash
 pip install pandas numpy scikit-learn statsmodels seaborn matplotlib scipy openpyxl ucimlrepo
+cd "Shakib Building Energy Efficiency Prediction"
 python energy_efficiency_prediction.py
 ```
 
@@ -237,27 +238,27 @@ flowchart LR
 </table>
 
 > [!NOTE]
-> Joint multi-output models perform almost identically to separate models. Residuals of the cooling model are mildly right-skewed (skewness 0.77), while the heating model is nearly symmetric (0.06). Detailed tables are in `results/` and `results/results_tables.md`; values may differ slightly across library versions.
+> Joint multi-output models perform almost identically to separate models. Residuals of the cooling model are mildly right-skewed (skewness 0.77), while the heating model is nearly symmetric (0.06). Detailed tables are in `Shakib Building Energy Efficiency Prediction/results/`, including `results_tables.md`; values may differ slightly across library versions.
 
 <img width="100%" src="divider.svg" alt="divider" />
 
 ## Visual Gallery
 <table>
   <tr>
-    <td width="50%" valign="top" align="center"><b>Target Distributions</b><br/><br/><img src="results/target_distributions.png" alt="Target distributions" /><br/><sub>Heating and cooling loads are bimodal, reflecting the two building heights.</sub></td>
-    <td width="50%" valign="top" align="center"><b>Nonlinearity Check</b><br/><br/><img src="results/nonlinearity_check.png" alt="Nonlinearity check" /><br/><sub>Loads versus compactness, glazing area, and height with group means.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Target Distributions</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/target_distributions.png" alt="Target distributions" /><br/><sub>Heating and cooling loads are bimodal, reflecting the two building heights.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Nonlinearity Check</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/nonlinearity_check.png" alt="Nonlinearity check" /><br/><sub>Loads versus compactness, glazing area, and height with group means.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center"><b>Correlation Matrix</b><br/><br/><img src="results/correlation_heatmap.png" alt="Correlation heatmap" /><br/><sub>Strong collinearity among compactness, surface area, roof area, and height.</sub></td>
-    <td width="50%" valign="top" align="center"><b>Variance Inflation Factors</b><br/><br/><img src="results/vif.png" alt="VIF" /><br/><sub>Initial VIF values (log scale) with the threshold of 10.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Correlation Matrix</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/correlation_heatmap.png" alt="Correlation heatmap" /><br/><sub>Strong collinearity among compactness, surface area, roof area, and height.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Variance Inflation Factors</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/vif.png" alt="VIF" /><br/><sub>Initial VIF values (log scale) with the threshold of 10.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center"><b>Model Comparison</b><br/><br/><img src="results/model_comparison.png" alt="Model comparison" /><br/><sub>Test RMSE of every model for heating and cooling loads.</sub></td>
-    <td width="50%" valign="top" align="center"><b>Predicted vs. Actual</b><br/><br/><img src="results/predicted_vs_actual.png" alt="Predicted vs actual" /><br/><sub>Polynomial + interaction OLS and Random Forest on the test set.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Model Comparison</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/model_comparison.png" alt="Model comparison" /><br/><sub>Test RMSE of every model for heating and cooling loads.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Predicted vs. Actual</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/predicted_vs_actual.png" alt="Predicted vs actual" /><br/><sub>Polynomial + interaction OLS and Random Forest on the test set.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top" align="center"><b>OLS Coefficients</b><br/><br/><img src="results/coefficients.png" alt="Coefficients" /><br/><sub>Standardized effects with 95% confidence intervals.</sub></td>
-    <td width="50%" valign="top" align="center"><b>Residual Analysis</b><br/><br/><img src="results/residual_analysis.png" alt="Residual analysis" /><br/><sub>Residuals vs. fitted, distribution, and Q-Q plots for both targets.</sub></td>
+    <td width="50%" valign="top" align="center"><b>OLS Coefficients</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/coefficients.png" alt="Coefficients" /><br/><sub>Standardized effects with 95% confidence intervals.</sub></td>
+    <td width="50%" valign="top" align="center"><b>Residual Analysis</b><br/><br/><img src="Shakib%20Building%20Energy%20Efficiency%20Prediction/results/residual_analysis.png" alt="Residual analysis" /><br/><sub>Residuals vs. fitted, distribution, and Q-Q plots for both targets.</sub></td>
   </tr>
 </table>
 
@@ -272,28 +273,30 @@ flowchart LR
 ## Repository Structure
 ```text
 .
-├── energy_efficiency_prediction.py
-├── ENB2012_data.xlsx
-├── results/
-│   ├── coefficients.png
-│   ├── coefficients_cooling.csv
-│   ├── coefficients_heating.csv
-│   ├── correlation_heatmap.png
-│   ├── cv_results.csv
-│   ├── feature_selection.csv
-│   ├── model_comparison.png
-│   ├── multioutput_comparison.csv
-│   ├── nonlinearity_check.png
-│   ├── predicted_vs_actual.png
-│   ├── residual_analysis.png
-│   ├── results_tables.md
-│   ├── target_distributions.png
-│   ├── test_results.csv
-│   └── vif.png
+├── Shakib Building Energy Efficiency Prediction/
+│   ├── energy_efficiency_prediction.py
+│   ├── ENB2012_data.xlsx
+│   ├── results/
+│   │   ├── coefficients.png
+│   │   ├── coefficients_cooling.csv
+│   │   ├── coefficients_heating.csv
+│   │   ├── correlation_heatmap.png
+│   │   ├── cv_results.csv
+│   │   ├── feature_selection.csv
+│   │   ├── model_comparison.png
+│   │   ├── multioutput_comparison.csv
+│   │   ├── nonlinearity_check.png
+│   │   ├── predicted_vs_actual.png
+│   │   ├── residual_analysis.png
+│   │   ├── results_tables.md
+│   │   ├── target_distributions.png
+│   │   ├── test_results.csv
+│   │   └── vif.png
 ├── banner.svg
 ├── divider.svg
 ├── footer.svg
 ├── shakib.png
+├── LICENSE
 └── README.md
 ```
 
@@ -312,12 +315,13 @@ Place `ENB2012_data.xlsx` (or an `ENB2012*.csv`) next to the script. If none is 
 
 **Step 3. Run the analysis**
 ```bash
+cd "Shakib Building Energy Efficiency Prediction"
 python energy_efficiency_prediction.py
 ```
 
 **Step 4. Collect the outputs**
 
-All tables (`.csv`, `.md`) and figures (`.png`) are written to the `results/` folder.
+All tables (`.csv`, `.md`) and figures (`.png`) are written to the `Shakib Building Energy Efficiency Prediction/results/` folder.
 
 <img width="100%" src="divider.svg" alt="divider" />
 
