@@ -357,12 +357,8 @@ If you use this work or the dataset, please cite the original dataset paper:
 <p align="center">
   <img src="shakib.png" width="150" alt="Md. Shakib Hossan" /><br/>
   <b>Md. Shakib Hossan</b><br/>
-  <img src="https://img.shields.io/badge/ID-2024--3--60--676-FF5E3A?style=flat-square" alt="ID" /><br/>
+  <img src="https://img.shields.io/badge/EAST WEST UNIVERSITY-FF5E3A?style=flat-square" alt="ID" /><br/>
   <sub>Team Member</sub>
 </p>
 
-<br/>
 
-<p align="center">
-  <img src="footer.svg" width="100%" alt="footer" />
-</p>
