@@ -1,0 +1,23 @@
+Target,Model,RMSE,MAE,R2
+heating_load,Mean baseline,10.053 +/- 0.408,9.116 +/- 0.409,-0.0181 +/- 0.0194
+heating_load,Single variable (compactness),7.810 +/- 0.498,6.001 +/- 0.400,0.3846 +/- 0.0533
+heating_load,OLS,2.875 +/- 0.165,2.145 +/- 0.134,0.9162 +/- 0.0108
+heating_load,Ridge,2.873 +/- 0.163,2.142 +/- 0.132,0.9163 +/- 0.0106
+heating_load,LASSO,2.874 +/- 0.165,2.137 +/- 0.132,0.9163 +/- 0.0105
+heating_load,OLS + polynomial,2.536 +/- 0.145,1.843 +/- 0.120,0.9346 +/- 0.0092
+heating_load,OLS + interactions,2.891 +/- 0.161,2.158 +/- 0.134,0.9153 +/- 0.0103
+heating_load,OLS + poly + interactions,2.551 +/- 0.142,1.853 +/- 0.121,0.9339 +/- 0.0089
+heating_load,Ridge + poly + interactions,2.098 +/- 0.157,1.599 +/- 0.105,0.9551 +/- 0.0081
+heating_load,Decision Tree,0.609 +/- 0.066,0.395 +/- 0.040,0.9962 +/- 0.0009
+heating_load,Random Forest,0.503 +/- 0.038,0.337 +/- 0.025,0.9974 +/- 0.0004
+cooling_load,Mean baseline,9.464 +/- 0.611,8.543 +/- 0.601,-0.0179 +/- 0.0170
+cooling_load,Single variable (compactness),7.246 +/- 0.696,5.618 +/- 0.540,0.4029 +/- 0.0628
+cooling_load,OLS,3.291 +/- 0.329,2.380 +/- 0.178,0.8762 +/- 0.0193
+cooling_load,Ridge,3.287 +/- 0.339,2.380 +/- 0.179,0.8765 +/- 0.0198
+cooling_load,LASSO,3.285 +/- 0.345,2.378 +/- 0.181,0.8766 +/- 0.0202
+cooling_load,OLS + polynomial,2.981 +/- 0.301,2.179 +/- 0.165,0.8983 +/- 0.0162
+cooling_load,OLS + interactions,3.308 +/- 0.327,2.395 +/- 0.182,0.8750 +/- 0.0190
+cooling_load,OLS + poly + interactions,2.996 +/- 0.293,2.190 +/- 0.170,0.8973 +/- 0.0155
+cooling_load,Ridge + poly + interactions,2.666 +/- 0.226,1.919 +/- 0.140,0.9188 +/- 0.0100
+cooling_load,Decision Tree,2.055 +/- 0.273,1.234 +/- 0.193,0.9515 +/- 0.0108
+cooling_load,Random Forest,1.760 +/- 0.288,1.091 +/- 0.183,0.9642 +/- 0.0100
